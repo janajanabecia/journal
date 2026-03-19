@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: #fafafa;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.theme-summer {
+  background-color: #fdf8f5;
+  color: #1e293b;
+}
+
+.theme-summer {
+  /* Remap Zinc to a warm Slate/Stone for summer */
+  --color-zinc-50: #1e293b;
+  --color-zinc-100: #334155;
+  --color-zinc-200: #475569;
+  --color-zinc-300: #475569;
+  --color-zinc-400: #64748b;
+  --color-zinc-500: #94a3b8;
+  --color-zinc-800: #e2e8f0;
+  --color-zinc-900: #f1f5f9;
+  --color-zinc-950: #f8fafc;
+  
+  /* Remap Emerald to a vibrant Summer Orange */
+  --color-emerald-100: #ffedd5;
+  --color-emerald-400: #fb923c;
+  --color-emerald-500: #f97316;
+  --color-emerald-600: #ea580c;
+  --color-emerald-700: #c2410c;
+  --color-emerald-900: #7c2d12;
+  --color-emerald-950: #431407;
+}
+
+/* Override hardcoded dark theme values */
+.theme-summer .bg-\[\#0a0a0a\] {
+  background-color: #fdf8f5 !important;
+}
+.theme-summer .bg-\[\#0a0a0a\]\/80 {
+  background-color: rgba(253, 248, 245, 0.8) !important;
+}
+.theme-summer .bg-\[\#121212\] {
+  background-color: #ffffff !important;
+  box-shadow: 0 4px 6px -1px rgba(249, 115, 22, 0.05), 0 2px 4px -1px rgba(249, 115, 22, 0.03) !important;
+}
+.theme-summer .border-white\/5 {
+  border-color: rgba(249, 115, 22, 0.15) !important;
+}
+.theme-summer .border-white\/10 {
+  border-color: rgba(249, 115, 22, 0.3) !important;
+}
+.theme-summer .bg-white\/5 {
+  background-color: rgba(249, 115, 22, 0.05) !important;
+}
+.theme-summer .bg-white\/10 {
+  background-color: rgba(249, 115, 22, 0.1) !important;
+}
+.theme-summer .bg-white\/\[0\.02\] {
+  background-color: rgba(249, 115, 22, 0.02) !important;
+}
+.theme-summer .hover\:bg-white\/5:hover {
+  background-color: rgba(249, 115, 22, 0.08) !important;
+}
+.theme-summer .hover\:bg-white\/10:hover {
+  background-color: rgba(249, 115, 22, 0.15) !important;
+}
+.theme-summer .shadow-\[0_0_10px_rgba\(16\,185\,129\,0\.2\)\] {
+  box-shadow: 0 0 10px rgba(249, 115, 22, 0.3) !important;
+}
+
